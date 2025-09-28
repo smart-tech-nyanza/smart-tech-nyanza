@@ -1,16 +1,14 @@
-## Hi there 👋
+# 👋 Welcome to Smart Tech Nyanza  
 
-<!--
-**smart-tech-nyanza/smart-tech-nyanza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+✨ Official profile of Smart Tech Nyanza ✨  
+💻 Sharing knowledge in **software development** & **web/mobile apps**  
+🌍 Empowering the community through technology in **Nyanza, Rwanda**  
 
-Here are some ideas to get you started:
+## 🔧 What we do
+- 💡 Web Development  
+- 📱 Mobile Apps  
+- 🎓 Tech Training & Tutorials  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with us
+- Email: smarttechnyanza@example.com  
+- GitHub: [@smart-tech-nyanza](https://github.com/smart-tech-nyanza)  
